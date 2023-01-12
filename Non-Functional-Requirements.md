@@ -1,4 +1,4 @@
-System should meet the following requirements:
+System should meet the following non-functiaonal requirements:
 - be secure
 - be correct
 - be quick
