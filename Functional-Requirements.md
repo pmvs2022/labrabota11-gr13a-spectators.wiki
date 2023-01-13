@@ -12,7 +12,7 @@
 10. Add theme swithcer to settings
 11. Add localization to the application
 12. Add translation (Belarusian, English, Russian)
-12. Add languager selector to settings
+12. Add language selector to settings
 13. Add vibration on add, remove voter/band
 14. Add vibration selector to settings
 15. Add info about developers to info page so that user could contact us in case of any questions
