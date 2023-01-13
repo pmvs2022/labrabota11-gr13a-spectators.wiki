@@ -1,3 +1,6 @@
+# Use-Case diagram
+![image](https://user-images.githubusercontent.com/75540967/212308994-c6867296-4c41-4314-a26b-20d1e9172c56.png)
+
 # Requirements
 
 1. Create navigation menu (containing button to main dashboard, settings, info)
